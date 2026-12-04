@@ -81,7 +81,9 @@ different Kroki image version.
 Open the repository in VS Code and reopen it in the Dev Container to use the
 provided editor extensions and Kroki integration. The `app` service is the
 development workspace; the `asciidoctor`, `kroki`, and `kroki-mermaid` services
-are used for document builds.
+are used for document builds. The AsciiDoc preview uses the local Kroki service
+for D2 diagrams, and the Compose network is internal so diagram previews do not
+send source to an external server.
 
 === Build with GitHub Actions
 
@@ -207,6 +209,8 @@ ComposeスタックはKrokiおよびMermaidサービスも起動するため、�
 リポジトリをVS Codeで開き、Dev Containerで再度開くと、提供されている
 拡張機能とKroki連携を利用できます。`app`サービスが開発用ワークスペース、
 `asciidoctor`、`kroki`、`kroki-mermaid`サービスがドキュメントビルド用です。
+AsciiDocプレビューのD2図はローカルのKrokiサービスで描画されます。
+Composeネットワークは内部ネットワークなので、図のソースは外部サーバーに送信されません。
 
 === GitHub Actionsでのビルド
 

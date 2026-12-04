@@ -21,7 +21,11 @@
       "settings": {
         "terminal.integrated.defaultProfile.linux": "bash",
         "asciidoc.extensions.enableKroki": true,
-        "asciidoc.kroki.serverUrl": "http://kroki:8000",
+        "asciidoc.extensions.kroki.serverUrl": "http://kroki:8000",
+        "asciidoc.preview.asciidoctorAttributes": {
+          "kroki-fetch-diagram": "",
+          "kroki-data-uri": ""
+        },
         "plantuml.render": "PlantUMLServer",
         "plantuml.server": "http://kroki:8000/plantuml",
         "plantuml.exportFormat": "svg"
@@ -30,7 +34,7 @@
   },
   "features": {
     "ghcr.io/devcontainers/features/git:1": {},
-    "ghcr.io/devcontainers/features/github-cli:1": {
+    "ghcr.io/devcontainers/features/github-cli:1.1.3": {
       "installDirectlyFromGitHubReleases": true,
       "extensions": ["github/gh-copilot"]
     },
