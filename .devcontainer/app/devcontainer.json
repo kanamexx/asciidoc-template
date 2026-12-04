@@ -23,6 +23,7 @@
         "asciidoc.extensions.enableKroki": true,
         "asciidoc.extensions.kroki.serverUrl": "http://kroki:8000",
         "asciidoc.preview.asciidoctorAttributes": {
+          // Enable image previews for D2 and other Kroki diagrams in the preview.
           "kroki-fetch-diagram": "",
           "kroki-data-uri": ""
         },
