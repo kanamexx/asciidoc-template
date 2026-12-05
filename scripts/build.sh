@@ -35,6 +35,9 @@ for LANG in $LANGUAGES; do
     
     mkdir -p /tmp/build/$LANG
     cd /tmp/build/$LANG
+
+    mkdir -p /tmp/build/images
+    cp -r /docs/images/* /tmp/build/images/
     
     echo "Generating HTML ($LANG)..."
     cp -r /docs/$LANG/* .
@@ -50,14 +53,14 @@ for LANG in $LANGUAGES; do
         index.adoc
     
     echo "Copying assets ($LANG)..."
-    mkdir -p /output/$LANG/images
-    cp -r /docs/images/* /output/$LANG/images/
+    # mkdir -p /output/$LANG/images
+    # cp -r /docs/images/* /output/$LANG/images/
     
     echo "Generating PDF ($LANG)..."
     cp -r /docs/$LANG/* .
     
     mkdir -p ../images ../pdf-configs
-    cp -r /docs/images/* ../images/ 2>/dev/null || true
+    # cp -r /docs/images/* ../images/ 2>/dev/null || true
     cp -r /docs/pdf-configs/* ../pdf-configs/ 2>/dev/null || true
 
     if [ "$LANG" = "ja" ]; then
